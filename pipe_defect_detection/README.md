@@ -1,6 +1,6 @@
-# PipeDefect — Metal Pipe Surface Defect Detection Dataset
+# PipeDefect — Metal Pipe Defect Detection Dataset
 
-> A YOLO-format object detection dataset for detecting surface defects on metal pipe contours. Consolidated from multiple labeled sources with content-level deduplication and zero cross-split leakage.
+> A YOLO-format object detection dataset for detecting defects on metal pipe contours. Consolidated from multiple labeled sources with content-level deduplication and zero cross-split leakage.
 
 ## Dataset Overview
 
@@ -69,7 +69,7 @@ If you use this dataset in your research, please cite:
   author    = {CHAO-CHING HO, PRADEEP KUMAR, YU-CHE LIN, EUGENE SU, YAN-HONG CHEN, and SHRUTI SHARMA},
   year      = {2026},
   url       = {https://github.com/AOI-Laboratory/PIPE},
-  note      = {YOLO-format object detection dataset for metal pipe surface defects (2-class)}
+  note      = {YOLO-format object detection dataset for metal pipe defects (2-class)}
 }
 ```
 
