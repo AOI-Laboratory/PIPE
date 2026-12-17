@@ -7,7 +7,7 @@ A collection of three YOLO-format datasets for metal pipe inspection, designed f
 | Dataset | Task | Classes | Train | Valid | Test | Total Images | Bounding Boxes |
 |---|---|---|---|---|---|---|---|
 | **[pipe_contour](pipe_contour/)** | Contour defect detection | 2 (`full_pipe`, `occluded_pipe`) | 484 | 150 | 122 | **756** | 1,684 |
-| **[pipe_defect_detection](pipe_defect_detection/)** | Surface defect detection | 2 (`full_pipe`, `occluded_pipe`) | 1,885 | 225 | — | **2,110** | 9,489 |
+| **[pipe_defect_detection](pipe_defect_detection/)** | Defect detection | 2 (`full_pipe`, `occluded_pipe`) | 1,885 | 225 | — | **2,110** | 9,489 |
 | **[pipe_mef_defect](pipe_mef_defect/)** | Multi-exposure fusion defect detection | 1 (`pipe_defect`) | 8,220 | 441 | — | **8,661** | 12,870 |
 
 **Total: 11,527 images across 3 datasets.**
