@@ -1,0 +1,10 @@
+# Metal pipe contour defect detection dataset
+# Unified from pipe_train8 + pipetrain2 + pipetrain3 + edit
+# Total: 484 train + 150 valid + 122 test = 756 images (deduplicated)
+
+train: ./train/images
+val:   ./valid/images
+test:  ./test/images
+
+nc: 2
+names: ['full_pipe', 'occluded_pipe']
